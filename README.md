@@ -2,8 +2,8 @@
 <p align="center">Senior Software Engineer · React · Next.js · Node.js · AI Integrations</p>
 
 <p align="center">
-  <a href="https://aliarsalan177.github.io" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Portfolio-aliarsalan177.github.io-8B5CF6?style=for-the-badge" alt="Portfolio" />
+  <a href="https://ali-arsalan.com" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/Portfolio-ali--arsalan.com-8B5CF6?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://sa.linkedin.com/in/ali-arsalan-517262156" target="_blank" rel="noopener">
     <img src="https://img.shields.io/badge/LinkedIn-Ali%20Arsalan-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
@@ -28,7 +28,7 @@ delivery end-to-end — from backend modules to high-performance frontends.
 
 > *"Clean code, continuous learning, and giving back to the community."*
 
-### 🔗 My Portfolio → **[aliarsalan177.github.io](https://aliarsalan177.github.io)**
+### 🔗 My Portfolio → **[ali-arsalan.com](https://ali-arsalan.com)**
 
 ---
 
@@ -50,10 +50,10 @@ downloadable `agent-<topic>.md` you can drop into your AI coding agent so it kno
 avoids the common mistakes.
 
 <p align="center">
-  <a href="https://aliarsalan177.github.io/guides" target="_blank" rel="noopener">
+  <a href="https://ali-arsalan.com/guides" target="_blank" rel="noopener">
     <img src="https://img.shields.io/badge/📖-Browse%20the%20Guides-8B5CF6?style=for-the-badge" alt="Engineering Guides" />
   </a>
-  <a href="https://aliarsalan177.github.io/agents/AGENTS-all.md" target="_blank" rel="noopener">
+  <a href="https://ali-arsalan.com/agents/AGENTS-all.md" target="_blank" rel="noopener">
     <img src="https://img.shields.io/badge/⬇️-Download%20all%20agent%20files-14121c?style=for-the-badge" alt="Download all agent guides" />
   </a>
 </p>
