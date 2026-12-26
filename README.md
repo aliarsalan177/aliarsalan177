@@ -10,7 +10,7 @@
   <a href="https://ali-arsalan.com/#contact"><img src="assets/btn-contact.svg" height="44" alt="Contact"></a>
 </p>
 
-<p align="center"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/about-narrow.svg"><img src="assets/about.svg" alt="I design, build and maintain web applications, from backend services and APIs to user interfaces. I also manage production infrastructure, integrate AI into applications and publish open-source developer tools."></picture></p>
+<p align="center"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/about-general-narrow.svg"><img src="assets/about-general.svg" alt="I design, build and maintain web applications, from backend services and APIs to user interfaces. I also manage production infrastructure, integrate AI into applications and publish open-source developer tools."></picture></p>
 
 ## What I do
 

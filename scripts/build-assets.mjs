@@ -75,7 +75,7 @@ const BUTTONS = [
 // Statement sheets. In `text`, *asterisks* mark the words drawn in the accent colour (in `sub`,
 // the words set in bold), \n forces a line break and \u00a0 keeps two words on one line.
 const ABOUT = {
-  file: 'about',
+  file: 'about-general',
   sheet: 'about',
   label: 'About',
   text: 'I design, build and maintain *web applications*, from *backend services* and APIs to *user interfaces*.',
