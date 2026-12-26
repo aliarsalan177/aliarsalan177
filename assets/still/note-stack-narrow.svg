@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="342.5" viewBox="0 0 320 274" role="img" aria-label="The right technology depends on the problem. These are the tools I reach for most often.">
+<title>The right technology depends on the problem. These are the tools I reach for most often.</title>
+<style>:root{--surface:#fdfcfa;--ink:#17171c;--muted:#5d5d6a;--faint:#73737f;--rule:#d3d1da;--grid:#f0eef4;--grid2:#e4e1ec;--accent:#6336e8;--accentSoft:#ece6ff}@media (prefers-color-scheme:dark){:root{--surface:#0e0e13;--ink:#ececf1;--muted:#a2a2b0;--faint:#858593;--rule:#34343f;--grid:#16161d;--grid2:#1f1f29;--accent:#a78bfa;--accentSoft:#211a3a}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.f-surface{fill:var(--surface)}.f-ink{fill:var(--ink)}.f-muted{fill:var(--muted)}.f-faint{fill:var(--faint)}
+.f-accent{fill:var(--accent)}.f-soft{fill:var(--accentSoft)}.f-none{fill:none}
+.s-ink{stroke:var(--ink)}.s-muted{stroke:var(--muted)}.s-faint{stroke:var(--faint)}.s-rule{stroke:var(--rule)}
+.s-accent{stroke:var(--accent)}.s-surface{stroke:var(--surface)}.s-grid{stroke:var(--grid)}.s-grid2{stroke:var(--grid2)}</style>
+<defs><pattern id="g1" x="5" y="3" width="10" height="10" patternUnits="userSpaceOnUse"><path class="f-none s-grid" d="M10 .5H.5V10"/></pattern><pattern id="g2" x="5" y="3" width="50" height="50" patternUnits="userSpaceOnUse"><path class="f-none s-grid2" d="M50 .5H.5V50"/></pattern><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="s-accent" d="M.5 0V5" stroke-width="1"/></pattern>
+<clipPath id="card"><rect x="5" y="3" width="310" height="268" rx="5"/></clipPath></defs>
+
+<rect class="f-surface" x="5" y="3" width="310" height="268" rx="5"/>
+<g clip-path="url(#card)"><rect x="5" y="3" width="310" height="122" fill="url(#g1)"/><rect x="5" y="3" width="310" height="122" fill="url(#g2)"/></g>
+
+<rect class="f-surface s-ink" x="64.5" y="22.5" width="34" height="26" rx="2" stroke-width="1.1"/><text class="mono f-ink" x="81.5" y="38.8" font-size="9.5" font-weight="400" text-anchor="middle">ui</text><rect class="f-surface s-ink" x="103.5" y="22.5" width="34" height="26" rx="2" stroke-width="1.1"/><text class="mono f-ink" x="120.5" y="38.8" font-size="9.5" font-weight="400" text-anchor="middle">api</text><rect class="f-surface s-ink" x="142.5" y="22.5" width="34" height="26" rx="2" stroke-width="1.1"/><text class="mono f-ink" x="159.5" y="38.8" font-size="9.5" font-weight="400" text-anchor="middle">db</text>
+<rect class="f-soft s-accent" x="182.5" y="22.5" width="74" height="26" rx="2" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text class="mono f-accent" x="219.5" y="38.8" font-size="9.5" font-weight="700" text-anchor="middle">problem</text>
+<path class="f-none s-faint" d="M64.5 53V91M176.5 53V65M256.5 53V91" stroke-dasharray="2 3"/>
+<path class="f-none s-ink" d="M64.5 65v14M176.5 65v14M66 72H175" stroke-width="1"/><path class="f-ink" d="M65 72l7.5-3v6zM176 72l-7.5-3v6z"/><rect class="f-surface" x="96" y="65" width="49" height="14"/><text class="mono f-ink" x="120.5" y="74.97" font-size="8.5" letter-spacing="1" text-anchor="middle">STACK</text>
+<path class="f-none s-ink" d="M64.5 91v14M256.5 91v14M66 98H255" stroke-width="1"/><path class="f-ink" d="M65 98l7.5-3v6zM256 98l-7.5-3v6z"/><rect class="f-surface" x="117.5" y="91" width="86" height="14"/><text class="mono f-ink" x="160.5" y="100.97" font-size="8.5" letter-spacing="1" text-anchor="middle">ENGINEERING</text>
+<path class="s-rule" d="M5 125.5h310"/>
+<rect class="f-none s-rule" x="5.5" y="3.5" width="309" height="267" rx="4.5"/>
+<text class="mono f-faint" x="23" y="151" font-size="8.5" letter-spacing="0.9" font-weight="400" text-anchor="start">GENERAL NOTE</text>
+<text class="mono f-faint" x="297" y="151" font-size="8.5" letter-spacing="0.9" font-weight="400" text-anchor="end">AA-177 · SHEET 3 OF 5</text>
+<text class="f-ink" x="23" y="179" font-size="18.5" font-weight="700" letter-spacing="-.2">The right technology</text>
+<text class="f-ink" x="23" y="204" font-size="18.5" font-weight="700" letter-spacing="-.2"><tspan class="f-accent">depends on the problem</tspan>.</text>
+<text class="f-muted" x="23" y="231" font-size="13">These are the tools I</text>
+<text class="f-muted" x="23" y="250" font-size="13">reach for most often.</text>
+</svg>

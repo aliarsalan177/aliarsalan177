@@ -6,17 +6,20 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helveti
 .f-surface{fill:var(--surface)}.f-ink{fill:var(--ink)}.f-muted{fill:var(--muted)}.f-faint{fill:var(--faint)}
 .f-accent{fill:var(--accent)}.f-soft{fill:var(--accentSoft)}.f-none{fill:none}
 .s-ink{stroke:var(--ink)}.s-muted{stroke:var(--muted)}.s-faint{stroke:var(--faint)}.s-rule{stroke:var(--rule)}
-.s-accent{stroke:var(--accent)}.s-surface{stroke:var(--surface)}.s-grid{stroke:var(--grid)}.s-grid2{stroke:var(--grid2)}</style>
+.s-accent{stroke:var(--accent)}.s-surface{stroke:var(--surface)}.s-grid{stroke:var(--grid)}.s-grid2{stroke:var(--grid2)}
+.pl,.pd,.rt,.rg{fill:none;stroke:var(--accent)}.pl,.pd{stroke-linecap:round}.pl{stroke-width:2.6;stroke-dasharray:7 9999}.pd{stroke-width:5;stroke-dasharray:.1 9999}.rt{stroke-width:1.5}.rg{stroke-width:1.2}.mk{fill:var(--accent);fill-opacity:.16;stroke:var(--accent);stroke-width:1.6}
+@keyframes k0{from{clip-path:inset(0 100% 0 0) fill-box}to{clip-path:inset(0) fill-box}}@keyframes k1{from{stroke-dasharray:var(--d);stroke-dashoffset:var(--l)}to{stroke-dasharray:var(--d);stroke-dashoffset:0}}@keyframes k2{from{opacity:0}}@keyframes k3{from{stroke-dasharray:var(--l) 9999;stroke-dashoffset:var(--l)}to{stroke-dasharray:var(--l) 9999;stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><pattern id="g1" x="5" y="3" width="10" height="10" patternUnits="userSpaceOnUse"><path class="f-none s-grid" d="M10 .5H.5V10"/></pattern><pattern id="g2" x="5" y="3" width="50" height="50" patternUnits="userSpaceOnUse"><path class="f-none s-grid2" d="M50 .5H.5V50"/></pattern><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="s-accent" d="M.5 0V5" stroke-width="1"/></pattern>
 <clipPath id="card"><rect x="5" y="3" width="790" height="199" rx="5"/></clipPath></defs>
 
 <rect class="f-surface" x="5" y="3" width="790" height="199" rx="5"/>
 <g clip-path="url(#card)"><rect x="5" y="3" width="182" height="199" fill="url(#g1)"/><rect x="5" y="3" width="182" height="199" fill="url(#g2)"/></g>
 
-<path class="f-none s-accent" d="M19 62.58H173M19 125.5H173" stroke-dasharray="5 4" stroke-width=".9"/>
-<text class="f-surface" x="96" y="125" font-size="88" font-weight="800" letter-spacing="-1" text-anchor="middle">9+</text>
-<text fill="url(#hatch)" x="96" y="125" font-size="88" font-weight="800" letter-spacing="-1" text-anchor="middle">9+</text>
-<text class="f-none s-ink" stroke-width="1.4" stroke-linejoin="round" x="96" y="125" font-size="88" font-weight="800" letter-spacing="-1" text-anchor="middle">9+</text>
+<path class="f-none s-accent" d="M19 62.58H173M19 125.5H173" stroke-dasharray="5 4" stroke-width=".9" style="--d:5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 4 5 9999;--l:171;animation:k1 0.9s cubic-bezier(.22,.61,.36,1) 0.2s backwards"/>
+<text class="f-surface" style="animation:k2 0.9s cubic-bezier(.22,.61,.36,1) 0.5s backwards" x="96" y="125" font-size="88" font-weight="800" letter-spacing="-1" text-anchor="middle">9+</text>
+<g style="animation:k0 1.3s linear 1.2s backwards"><text fill="url(#hatch)" x="96" y="125" font-size="88" font-weight="800" letter-spacing="-1" text-anchor="middle">9+</text></g>
+<text class="f-none s-ink" stroke-width="1.4" stroke-linejoin="round" style="--l:372;animation:k3 1.7s cubic-bezier(.45,.05,.3,1) 0.5s backwards" x="96" y="125" font-size="88" font-weight="800" letter-spacing="-1" text-anchor="middle">9+</text>
 <text class="mono f-ink" x="96" y="147" font-size="8.5" letter-spacing="0.9" font-weight="400" text-anchor="middle">YEARS IN PRODUCTION</text>
 <path class="s-rule" d="M187.5 3v199"/>
 <rect class="f-none s-rule" x="5.5" y="3.5" width="789" height="198" rx="4.5"/>

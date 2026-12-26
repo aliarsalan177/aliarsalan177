@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="420" viewBox="0 0 320 336" role="img" aria-label="End of drawing. Let’s work together. I’m open to senior, staff and technical lead roles. Available for remote opportunities worldwide. Open to work, Remote · Worldwide. Get in touch.">
+<title>End of drawing. Let’s work together. I’m open to senior, staff and technical lead roles. Available for remote opportunities worldwide. Open to work, Remote · Worldwide. Get in touch.</title>
+<style>:root{--surface:#fdfcfa;--ink:#17171c;--muted:#5d5d6a;--faint:#73737f;--rule:#d3d1da;--grid:#f0eef4;--grid2:#e4e1ec;--accent:#6336e8;--accentSoft:#ece6ff}@media (prefers-color-scheme:dark){:root{--surface:#0e0e13;--ink:#ececf1;--muted:#a2a2b0;--faint:#858593;--rule:#34343f;--grid:#16161d;--grid2:#1f1f29;--accent:#a78bfa;--accentSoft:#211a3a}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.f-surface{fill:var(--surface)}.f-ink{fill:var(--ink)}.f-muted{fill:var(--muted)}.f-faint{fill:var(--faint)}
+.f-accent{fill:var(--accent)}.f-soft{fill:var(--accentSoft)}.f-none{fill:none}
+.s-ink{stroke:var(--ink)}.s-muted{stroke:var(--muted)}.s-faint{stroke:var(--faint)}.s-rule{stroke:var(--rule)}
+.s-accent{stroke:var(--accent)}.s-surface{stroke:var(--surface)}.s-grid{stroke:var(--grid)}.s-grid2{stroke:var(--grid2)}</style>
+<defs><pattern id="g1" x="5.5" y="3.5" width="10" height="10" patternUnits="userSpaceOnUse"><path class="f-none s-grid" d="M10 .5H.5V10"/></pattern><pattern id="g2" x="5.5" y="3.5" width="50" height="50" patternUnits="userSpaceOnUse"><path class="f-none s-grid2" d="M50 .5H.5V50"/></pattern>
+<clipPath id="sheet"><rect x="5.5" y="3.5" width="309" height="329" rx="3"/></clipPath>
+<filter id="ink" x="-5%" y="-15%" width="110%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6"/></filter></defs>
+
+<rect class="f-surface" x="5.5" y="3.5" width="309" height="329" rx="3"/>
+<g clip-path="url(#sheet)"><rect x="5.5" y="3.5" width="309" height="329" fill="url(#g1)"/><rect x="5.5" y="3.5" width="309" height="329" fill="url(#g2)"/></g>
+<rect class="f-none s-ink" x="5.5" y="3.5" width="309" height="329" rx="3"/>
+<text class="mono f-ink" x="26" y="40" font-size="9" letter-spacing="0.9" font-weight="400" text-anchor="start">END OF DRAWING</text><text class="mono f-faint" x="26" y="54" font-size="8" letter-spacing="0.7" font-weight="400" text-anchor="start">AA-177 · SHEET 5 OF 5</text>
+<text class="f-ink" x="24" y="112" font-size="34" font-weight="800" letter-spacing="-1">Let’s work</text>
+<text class="f-ink" x="24" y="148" font-size="34" font-weight="800" letter-spacing="-1">together.</text>
+<path class="f-none s-accent" d="M26 164c25.97-5 51.95-6 77.92-3.5 21.98 2 43.95 1 67.93-3" stroke-width="3" stroke-linecap="round"/>
+<path class="f-none s-accent" d="M42.98 169.5c31.97-3 65.93-3.5 117.88-5.5" stroke-width="1.5" stroke-linecap="round"/>
+<text class="f-muted" x="26" y="190" font-size="13.5">I’m open to senior, staff and</text>
+<text class="f-muted" x="26" y="209.5" font-size="13.5">technical lead roles.</text>
+<text class="f-muted" x="26" y="229" font-size="13.5">Available for remote</text>
+<text class="f-muted" x="26" y="248.5" font-size="13.5">opportunities worldwide.</text>
+<g transform="rotate(-6 227.5 55) translate(227.5 55) scale(0.68)" filter="url(#ink)">
+  <rect class="f-none s-accent" x="-98" y="-30" width="196" height="60" rx="7" stroke-width="3"/>
+  <rect class="f-none s-accent" x="-92" y="-24" width="184" height="48" rx="3" stroke-width="1.1"/>
+  <text class="f-accent" x="0" y="3" font-size="18" font-weight="800" letter-spacing="1.5" text-anchor="middle">OPEN TO WORK</text>
+  <text class="mono f-accent" x="0" y="17" font-size="10" letter-spacing="1" text-anchor="middle">REMOTE · WORLDWIDE</text>
+</g>
+<rect class="f-ink" x="26" y="277" width="149" height="32" rx="4"/>
+<text class="mono" x="42" y="297.2" font-size="11.5" letter-spacing="1.1" font-weight="600" style="fill:var(--surface)">GET IN TOUCH</text>
+<path class="f-none s-surface" d="M147 293h13M155 288.5l5 4.5-5 4.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
