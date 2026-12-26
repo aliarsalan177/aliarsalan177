@@ -1,86 +1,63 @@
-<h1 align="center">Hi 👋, I'm Ali Arsalan</h1>
-<p align="center">Senior Software Engineer · React · Next.js · Node.js · AI Integrations</p>
+<!-- generated:start -->
+<!-- This part is written by scripts/build-assets.mjs. Edit the content there, then run: node scripts/build-assets.mjs -->
+
+<p align="center"><a href="https://ali-arsalan.com/"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/hero-narrow.svg"><img src="assets/hero.svg" alt="Ali Arsalan, Senior Software Engineer. I design the platforms other engineers build on. Platform Architecture, Full-Stack Engineering, Applied AI. 9+ years in production. Scope: Architecture to production. Domain: SaaS and e-commerce. Location: Somewhere on Earth. Work: Remote, Worldwide. Status: Open to opportunities."></picture></a></p>
 
 <p align="center">
-  <a href="https://ali-arsalan.com" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Portfolio-ali--arsalan.com-8B5CF6?style=for-the-badge" alt="Portfolio" />
-  </a>
-  <a href="https://sa.linkedin.com/in/ali-arsalan-517262156" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/LinkedIn-Ali%20Arsalan-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://coff.ee/aliarsalan177" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/☕-Buy%20me%20a%20coffee-yellow?style=for-the-badge" alt="Buy Me a Coffee" />
-  </a>
+  <a href="https://ali-arsalan.com/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ali-arsalan-517262156/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://ali-arsalan.com/Ali_Arsalan_Resume.pdf"><img src="assets/btn-cv.svg" height="44" alt="Download CV"></a>
+  <a href="https://ali-arsalan.com/#contact"><img src="assets/btn-contact.svg" height="44" alt="Contact"></a>
 </p>
 
----
+<p align="center"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/about-narrow.svg"><img src="assets/about.svg" alt="Founding member of Salla’s Platform team, where I architected a micro-frontend ecosystem and built a shared UI SDK adopted across every engineering squad. My experience spans full-stack product development, infrastructure, e-commerce and AI integration. I also publish open-source developer tools."></picture></p>
 
-## 👨‍💻 About Me
+## What I do
 
-Senior software engineer with **9+ years** building scalable **SaaS** and **e-commerce** platforms.
-I architect **micro-frontends** and **design systems**, ship **AI / RAG-powered** workflows, and own
-delivery end-to-end — from backend modules to high-performance frontends.
+<p align="center"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/figures-narrow.svg"><img src="assets/figures.svg" alt="Fig. 1, System architecture. Designing application boundaries, APIs and shared platforms that let teams deploy independently. Fig. 2, Infrastructure and operations. Deploying and operating Linux servers, containerized applications, web infrastructure and mail services. Fig. 3, E-commerce and Magento 2. Building custom Magento 2 modules, storefronts, third-party integrations and multi-store commerce platforms. Fig. 4, Applied AI. Building retrieval pipelines, AI agents and LLM-powered workflows for applications and developer tools. Fig. 5, Design systems. Turning Figma designs into accessible components and shared UI libraries across frameworks. Fig. 6, Technical leadership. Setting engineering standards, reviewing architecture, mentoring developers and improving delivery."></picture></p>
 
-- 🏗️ Frontend architecture at scale (Single-SPA micro-frontends, shared UI SDKs)
-- 🤖 AI & LLM engineering — RAG pipelines, agents, and LLM tooling in real products
-- ⚡ Performance obsessed — Lighthouse 90+ as a baseline
-- 🤝 Mentoring engineers & contributing to developer education
-
-> *"Clean code, continuous learning, and giving back to the community."*
-
-### 🔗 My Portfolio → **[ali-arsalan.com](https://ali-arsalan.com)**
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it is |
-|---|---|
-| **[throttle.ai](https://github.com/aliarsalan177/throttle.ai)** | Universal proxy that cuts LLM token usage **50–90%** without losing context — prompt caching, dedup, diff compression. Works with Claude Code, Cline, aider & more. |
-| **[Formwright](https://github.com/aliarsalan177/formwright)** | LLM schema-driven, signal-reactive, **framework-agnostic form engine** — surgical DOM updates, ~12 KB, zero deps. |
-| **[Social Support Wizard](https://github.com/aliarsalan177/social-support-wizard)** | React 19 + OpenAI "Help Me Write" assistant, bilingual EN/AR (RTL). |
-| **[Retail Management](https://github.com/aliarsalan177/retail-management)** | Multi-store e-commerce integration & shipping platform (Next.js 15, DrizzleORM). |
-
----
-
-## 📚 Engineering Guides for AI Agents
-
-I distilled **30+ tech topics** into **agent playbooks + cheat references + interview prep** — each with a
-downloadable `agent-<topic>.md` you can drop into your AI coding agent so it knows the fundamentals and
-avoids the common mistakes.
+## Technology stack
 
 <p align="center">
-  <a href="https://ali-arsalan.com/guides" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/📖-Browse%20the%20Guides-8B5CF6?style=for-the-badge" alt="Engineering Guides" />
-  </a>
-  <a href="https://ali-arsalan.com/agents/AGENTS-all.md" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/⬇️-Download%20all%20agent%20files-14121c?style=for-the-badge" alt="Download all agent guides" />
-  </a>
+  <picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/note-stack-narrow.svg"><img src="assets/note-stack.svg" alt="The right technology depends on the problem. These are the tools I reach for most often."></picture>
+  <picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/stack-narrow.svg"><img src="assets/stack.svg" alt="Architecture: Multi-tenant SaaS, API design, Micro-frontends, Single-SPA, Event-driven systems, Design systems. Frontend and design: React, Next.js, Vue, Angular, Stencil.js, TypeScript, TanStack Query, Tailwind CSS, Figma, UI and UX design. Backend: Node.js, NestJS, Laravel, FastAPI, REST, GraphQL, WebSockets. Infrastructure: Linux, Docker, Kubernetes, Nginx, AWS, Azure, Cloudflare, CI/CD, Mail servers. Data: PostgreSQL, MySQL, MongoDB, Redis, OpenSearch. Applied AI: OpenAI APIs, RAG pipelines, Vector databases, AI agents, LLM tooling. Commerce: Magento 2, Custom modules, Multi-store, Third-party integrations. Quality: Jest, Vitest, Cypress, Playwright, Performance budgets, Automated testing."></picture>
 </p>
 
-<p align="center"><sub>JavaScript · TypeScript · React · Next.js · Node · Python · Rust · Go · AI/LLM · System Design · and 20+ more</sub></p>
+<details>
+<summary>Additional tools and technologies</summary>
+<br>
 
----
+- **Languages:** TypeScript, JavaScript, Python, PHP, SQL
+- **Frontend:** SolidJS, Redux, Zustand, shadcn/ui, Storybook, UI libraries
+- **Mobile:** React Native, Ionic, iOS
+- **Architecture:** Modular monoliths, Microservices, Offline-first, Platform migrations
+- **Delivery:** GitHub Actions, GitLab CI, Bitbucket Pipelines, Vercel
+- **AI:** Prompt engineering
+- **Security:** Cybersecurity, Mail authentication (SPF, DKIM, DMARC)
 
-## 🛠️ Tech I Use
+The complete toolkit is on [my portfolio](https://ali-arsalan.com/#skills).
+
+</details>
+
+## Open source and writing
+
+<p align="center"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/notes-narrow.svg"><img src="assets/notes.svg" alt="Outside work, I publish open-source developer tools and write engineering guides. The guides cover the problems I run into while building software."></picture></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,php,react,nextjs,vue,angular,solidjs,redux,tailwind,nodejs,nestjs,fastapi,graphql,laravel,postgres,mysql,mongodb,redis,docker,kubernetes,aws,cloudflare,nginx,git,linux,figma&perline=14" />
+  <a href="https://ali-arsalan.com/guides/">Engineering&nbsp;guides</a>&nbsp;·
+  <a href="https://ali-arsalan.com/#writing">Articles</a>&nbsp;·
+  <a href="https://ali-arsalan.com/formwright/">Formwright&nbsp;docs&nbsp;and&nbsp;demos</a><br>
+  <a href="https://www.npmjs.com/search?q=%40formwright">Formwright&nbsp;on&nbsp;npm</a>&nbsp;·
+  <a href="https://github.com/aliarsalan177/formwright">formwright&nbsp;on&nbsp;GitHub</a>&nbsp;·
+  <a href="https://github.com/aliarsalan177/throttle.ai">throttle.ai&nbsp;on&nbsp;GitHub</a>
 </p>
 
-<p align="center"><em>AI &amp; LLMs:</em> OpenAI APIs · RAG pipelines · Vector DBs · AI agents · Prompt engineering</p>
+<p align="center"><a href="https://ali-arsalan.com/#contact"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/cta-narrow.svg"><img src="assets/cta.svg" alt="End of drawing. Let’s work together. I’m open to senior, staff and technical lead roles. Available for remote work worldwide. Open to work, Remote · Worldwide. Get in touch."></picture></a></p>
 
----
+<p align="center"><sub>
+  AA-177&nbsp;·
+  <a href="scripts/build-assets.mjs">Drawn&nbsp;with&nbsp;code</a>&nbsp;·
+  <a href="https://buymeacoffee.com/aliarsalan177">Buy&nbsp;me&nbsp;a&nbsp;coffee</a>
+</sub></p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-aliarsalan177s-projects.vercel.app/api?username=aliarsalan177&show_icons=true&theme=dark&bg_color=0d1117&hide_border=true&count_private=true" alt="Ali Arsalan GitHub stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats-aliarsalan177s-projects.vercel.app/api/top-langs?username=aliarsalan177&layout=compact&theme=dark&bg_color=0d1117&hide_border=true&langs_count=10" alt="Top Languages" />
-</p>
-
----
-
-<p align="center"><sub>🌍 Based on planet Earth · Open to remote senior frontend, full-stack &amp; AI-integration roles worldwide</sub></p>
+<!-- generated:end -->
