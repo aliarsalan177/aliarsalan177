@@ -1,7 +1,7 @@
 <!-- generated:start -->
 <!-- This part is written by scripts/build-assets.mjs. Edit the content there, then run: node scripts/build-assets.mjs -->
 
-<p align="center"><a href="https://ali-arsalan.com/"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/hero-narrow.svg"><img src="assets/hero.svg" alt="Ali Arsalan, Senior Software Engineer. I design the platforms other engineers build on. Platform Architecture, Full-Stack Engineering, Applied AI. 9+ years in production. Scope: Architecture to production. Domain: SaaS and e-commerce. Location: Somewhere on Earth. Work: Remote, Worldwide. Status: Open to opportunities."></picture></a></p>
+<p align="center"><a href="https://ali-arsalan.com/"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/hero-narrow.svg"><img src="assets/hero.svg" alt="Ali Arsalan, Senior Software Engineer. I design the platforms other engineers build on. Platform Architecture, Full-Stack Engineering, Applied AI. 9+ years in production. Scope: Architecture to production. Domain: SaaS and e-commerce. Experience: 9+ years. Work: Remote, Worldwide. Status: Open to opportunities."></picture></a></p>
 
 <p align="center">
   <a href="https://ali-arsalan.com/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
@@ -10,7 +10,7 @@
   <a href="https://ali-arsalan.com/#contact"><img src="assets/btn-contact.svg" height="44" alt="Contact"></a>
 </p>
 
-<p align="center"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/about-narrow.svg"><img src="assets/about.svg" alt="Founding member of Salla’s Platform team, where I architected a micro-frontend ecosystem and built a shared UI SDK adopted across every engineering squad. My experience spans full-stack product development, infrastructure, e-commerce and AI integration. I also publish open-source developer tools."></picture></p>
+<p align="center"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/about-narrow.svg"><img src="assets/about.svg" alt="I design, build and maintain web applications, from backend services and APIs to user interfaces. I also manage production infrastructure, integrate AI into applications and publish open-source developer tools."></picture></p>
 
 ## What I do
 
@@ -52,7 +52,7 @@ The complete toolkit is on [my portfolio](https://ali-arsalan.com/#skills).
   <a href="https://github.com/aliarsalan177/throttle.ai">throttle.ai&nbsp;on&nbsp;GitHub</a>
 </p>
 
-<p align="center"><a href="https://ali-arsalan.com/#contact"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/cta-narrow.svg"><img src="assets/cta.svg" alt="End of drawing. Let’s work together. I’m open to senior, staff and technical lead roles. Available for remote work worldwide. Open to work, Remote · Worldwide. Get in touch."></picture></a></p>
+<p align="center"><a href="https://ali-arsalan.com/#contact"><picture><source media="(max-width: 681px), (min-width: 768px) and (max-width: 977px)" srcset="assets/cta-narrow.svg"><img src="assets/cta.svg" alt="End of drawing. Let’s work together. I’m open to senior, staff and technical lead roles. Available for remote opportunities worldwide. Open to work, Remote · Worldwide. Get in touch."></picture></a></p>
 
 <p align="center"><sub>
   AA-177&nbsp;·

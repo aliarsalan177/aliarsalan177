@@ -59,7 +59,7 @@ const PROFILE = {
   block: [
     ['Scope', 'Architecture to production'],
     ['Domain', 'SaaS and e-commerce'],
-    ['Location', 'Somewhere on Earth'],
+    ['Experience', `${YEARS} years`],
     ['Work', 'Remote · Worldwide'],
     ['Status', 'Open to opportunities'],
   ],
@@ -78,8 +78,8 @@ const ABOUT = {
   file: 'about',
   sheet: 'about',
   label: 'About',
-  text: 'Founding member of *Salla’s Platform\u00a0team*, where I architected a *micro-frontend ecosystem* and built a *shared UI\u00a0SDK* adopted across every engineering squad.',
-  sub: 'My experience spans full-stack product development, infrastructure, e-commerce and AI\u00a0integration. I also publish *open-source developer tools*.',
+  text: 'I design, build and maintain *web applications*, from *backend services* and APIs to *user interfaces*.',
+  sub: 'I also manage production infrastructure, integrate AI into applications and publish *open-source developer tools*.',
   unit: 'years in production',
 };
 
@@ -174,7 +174,7 @@ const STACK = {
 const CTA = {
   label: 'End of drawing',
   title: ['Let’s work', 'together.'],
-  sub: ['I’m open to senior, staff and technical lead roles.', 'Available for remote work worldwide.'],
+  sub: ['I’m open to senior, staff and technical lead roles.', 'Available for remote opportunities worldwide.'],
   stamp: ['Open to work', 'Remote · Worldwide'],
   button: 'Get in touch',
   href: LINKS.contact,
@@ -479,7 +479,7 @@ function hero(narrow) {
     ? { L: 32, nameSize: 40, base: 90, guideEnd: 290, dimEnd: 251.5, dimY: 114, roleY: 152, roleSize: 18,
         lineY: 178, lineStep: 22, lineSize: 16.5, tagY: 218, tagW: 258, tagRows: 2,
         cx: 105, hw: 62, hh: 21, t: 6, step: 27, top: 317, lead: 22, partSize: 9.5,
-        rowH: 23, keyW: 70, valueSize: 12.5, blockX: i.x, blockW: i.w }
+        rowH: 23, keyW: 76, valueSize: 12.5, blockX: i.x, blockW: i.w }
     : { L: 44, nameSize: 66, base: 146, guideEnd: 428, dimEnd: 408.5, dimY: 174, roleY: 216, roleSize: 22,
         lineY: 243, lineStep: 22, lineSize: 16.5, tagY: 288, tagW: 424, tagRows: 1,
         cx: 578, hw: 80, hh: 24, t: 6, step: 30, top: 62, lead: 22, partSize: 10,
